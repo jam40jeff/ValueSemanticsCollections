@@ -11,7 +11,7 @@
     </PropertyGroup>
 
     <ItemGroup Condition="'$(UsingMicrosoftNETSdk)' == 'true'">
-        <PackageReference Include="MinVer" Version="6.1.0" PrivateAssets="all" />
+        <PackageReference Include="MinVer" Version="8.0.0" PrivateAssets="all" />
     </ItemGroup>
 
     <PropertyGroup Condition="'$(UsingMicrosoftNETSdk)' == 'true'">
